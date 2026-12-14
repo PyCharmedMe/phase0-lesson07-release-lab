@@ -1,11 +1,12 @@
-# Initial working Course Portal - v1.0 baseline.
+# Phase 0 Lesson 7: candidate v1.1, intentionally has a regression.
+# The progress tracker works, but the main lesson list is incomplete.
 app:
   name: "Course Portal"
-  version: "v1.0"
+  version: "v1.1"
   port: 8082
 progress:
-  enabled: false
+  enabled: true
 lessons:
-  show_completed_only: false
+  show_completed_only: true
 report:
   enabled: false
