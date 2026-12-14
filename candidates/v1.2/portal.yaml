@@ -1,0 +1,12 @@
+# Instructor-prepared v1.2 release candidate.
+# The new report button appears, but its template is absent from the package.
+app:
+  name: "Course Portal"
+  version: "v1.2"
+  port: 8082
+progress:
+  enabled: true
+lessons:
+  show_completed_only: false
+report:
+  enabled: true

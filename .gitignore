@@ -1,10 +1,14 @@
-# Stage 1: do not include empty lab placeholders in the baseline commit.
-scripts/
-candidates/
+
+# Generated local deployment folders
 deployments/
+
+# Python temporary files
 **/__pycache__/
 *.pyc
+
+# Local editor/system files
 .vscode/
 .DS_Store
+
+# Students build v1.1 during the lesson
 releases/course-portal-v1.1.tar.gz
-releases/course-portal-v1.2.tar.gz
