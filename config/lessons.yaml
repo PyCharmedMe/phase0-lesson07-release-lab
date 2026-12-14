@@ -1,0 +1,18 @@
+# Actual eight Phase 0 pre-course lessons; six have been completed.
+lessons:
+  - title: "Welcome to DevOps & Your Learning Toolkit"
+    completed: true
+  - title: "How the Internet Works"
+    completed: true
+  - title: "Operating Systems & Virtual Machines 101"
+    completed: true
+  - title: "Command Line Comfort"
+    completed: true
+  - title: "Scripting Fundamentals"
+    completed: true
+  - title: "Config Files & Data Formats"
+    completed: true
+  - title: "How Software Is Built and Shipped"
+    completed: false
+  - title: "Cloud Computing Concepts"
+    completed: false

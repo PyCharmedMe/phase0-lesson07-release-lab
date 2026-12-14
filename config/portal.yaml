@@ -1,0 +1,11 @@
+# Initial working Course Portal - v1.0 baseline.
+app:
+  name: "Course Portal"
+  version: "v1.0"
+  port: 8082
+progress:
+  enabled: false
+lessons:
+  show_completed_only: false
+report:
+  enabled: false

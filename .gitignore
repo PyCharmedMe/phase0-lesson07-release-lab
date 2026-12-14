@@ -1,0 +1,10 @@
+# Stage 1: do not include empty lab placeholders in the baseline commit.
+scripts/
+candidates/
+deployments/
+**/__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+releases/course-portal-v1.1.tar.gz
+releases/course-portal-v1.2.tar.gz
